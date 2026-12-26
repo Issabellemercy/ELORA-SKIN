@@ -1,0 +1,2083 @@
+/* ANNOUNCEMENT BAR RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .announcement-bar {
+        min-height: 36px;
+        padding: 8px 12px;
+    }
+
+    .announcement-bar p {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 360px) {
+    .announcement-bar p {
+        font-size: 7px;
+        letter-spacing: 0.7px;
+    }
+}
+
+
+/* =================================
+   TABLET HEADER
+================================= */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .header-main {
+        height: 78px;
+        padding: 0 25px;
+    }
+
+    .brand-logo {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
+
+    .main-navigation {
+        min-height: 50px;
+        gap: 25px;
+    }
+
+    .main-navigation a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}
+
+/* =================================
+   MOBILE HEADER
+================================= */
+
+@media (max-width: 600px) {
+
+    .header-main {
+        height: 76px;
+        padding: 0 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Hamburger on the left */
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+    }
+
+    /* Logo beside hamburger */
+
+    .brand-logo {
+        position: static;
+        transform: none;
+        font-size: 19px;
+        letter-spacing: 2px;
+        margin-left: 12px;
+        margin-right: auto;
+    }
+
+    /* Hide desktop search */
+
+    .desktop-search {
+        display: none;
+    }
+
+    /* Show mobile search */
+
+    .mobile-search {
+        display: inline-flex;
+    }
+
+    .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin-left: auto;
+    }
+
+    .header-icon {
+        font-size: 17px;
+    }
+
+    /* Mobile dropdown navigation */
+
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        min-height: auto;
+        padding: 15px 22px 25px;
+        background: var(--color-background);
+        border-top: 1px solid rgba(48, 34, 30, 0.08);
+        box-shadow: 0 12px 20px rgba(48, 34, 30, 0.08);
+
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 0;
+    }
+
+    .main-navigation.is-open {
+        display: flex;
+    }
+
+    .main-navigation a {
+        width: 100%;
+        padding: 14px 0;
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        border-bottom: 1px solid rgba(48, 34, 30, 0.07);
+    }
+
+    .main-navigation a:last-child {
+        border-bottom: none;
+    }
+
+    /* Hamburger transforms into an X */
+
+    .menu-toggle.is-active span:nth-child(1) {
+        transform: translateY(6.5px) rotate(45deg);
+    }
+
+    .menu-toggle.is-active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.is-active span:nth-child(3) {
+        transform: translateY(-6.5px) rotate(-45deg);
+    }
+
+}
+
+/* Very small phones */
+
+@media (max-width: 360px) {
+
+    .header-main {
+        padding: 0 12px;
+    }
+
+    .brand-logo {
+        font-size: 16px;
+        letter-spacing: 1.5px;
+        margin-left: 8px;
+    }
+
+    .header-actions {
+        gap: 16px;
+    }
+
+}
+
+
+/* ================================
+   HERO RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 620px;
+        height: 78vh;
+    }
+
+    .hero-video {
+        object-position: 58% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(25, 17, 14, 0.62),
+            rgba(25, 17, 14, 0.24)
+        );
+    }
+
+    .hero-content {
+        padding: 0 30px;
+    }
+
+    .hero-content h1 {
+        max-width: 520px;
+        font-size: clamp(38px, 8vw, 54px);
+    }
+
+    .hero-description {
+        max-width: 390px;
+        font-size: 13px;
+    }
+
+    .hero-scroll {
+        left: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        min-height: 580px;
+        height: 76svh;
+    }
+
+    .hero-video {
+        object-position: 60% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(25, 17, 14, 0.65),
+            rgba(25, 17, 14, 0.30)
+        );
+    }
+
+    .hero-content {
+        padding: 0 22px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+        margin-bottom: 17px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .hero-button {
+        padding: 15px 23px;
+    }
+
+    .hero-scroll {
+        left: 22px;
+        bottom: 22px;
+        font-size: 8px;
+    }
+}
+
+/* =========================================
+   ELORA EDITORIAL RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .beauty-edit-section {
+        padding: 45px 30px 60px;
+    }
+
+    .beauty-edit-container {
+        gap: 45px;
+    }
+
+    .beauty-edit-visual {
+        height: 520px;
+    }
+
+    .edit-heading {
+        font-size: 48px;
+    }
+
+    .edit-description {
+        font-size: 13px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .beauty-edit-section {
+        padding: 38px 22px 55px;
+    }
+
+    .beauty-edit-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .beauty-edit-visual {
+        height: 500px;
+    }
+
+    .beauty-edit-content {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .edit-heading {
+        font-size: clamp(42px, 8vw, 54px);
+    }
+
+    .edit-description {
+        max-width: 100%;
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .edit-bottom-note {
+        margin-top: 38px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .beauty-edit-section {
+        padding: 28px 17px 45px;
+    }
+
+    .beauty-edit-container {
+        gap: 28px;
+    }
+
+    .beauty-edit-visual {
+        height: 390px;
+    }
+
+    .image-caption {
+        padding: 14px;
+        font-size: 8px;
+        letter-spacing: 1.2px;
+    }
+
+    .edit-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.4px;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .edit-eyebrow span {
+        width: 18px;
+    }
+
+    .edit-heading {
+        font-size: 40px;
+        line-height: 1.16;
+        margin-bottom: 20px;
+    }
+
+    .edit-description {
+        font-size: 12px;
+        margin-bottom: 25px;
+    }
+
+    .edit-button {
+        width: 100%;
+        min-height: 52px;
+        padding: 0 15px;
+        justify-content: space-between;
+        font-size: 8px;
+    }
+
+    .edit-bottom-note {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+        margin-top: 30px;
+    }
+
+}
+
+
+/* =================================
+   COLLECTIONS RESPONSIVENESS
+================================= */
+
+@media (max-width: 1024px) {
+
+    .collections-section {
+        padding: 40px 30px 60px;
+    }
+
+    .collections-grid {
+        gap: 18px;
+    }
+
+    .collection-card {
+        height: 510px;
+    }
+
+    .collection-card-content {
+        left: 27px;
+        right: 25px;
+        bottom: 32px;
+    }
+
+    .collection-card-content h3 {
+        font-size: 43px;
+    }
+
+}
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    .collections-section {
+        padding: 35px 22px 55px;
+    }
+
+    .collections-heading {
+        margin-bottom: 30px;
+    }
+
+    .collections-title {
+        font-size: 45px;
+    }
+
+    .collections-description {
+        max-width: 470px;
+        font-size: 12px;
+    }
+
+    .collections-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .collection-card {
+        height: 500px;
+    }
+
+    .collection-card-content {
+        left: 30px;
+        right: 30px;
+        bottom: 35px;
+    }
+
+    .collection-card-content h3 {
+        font-size: 48px;
+    }
+
+    .collection-card-description {
+        max-width: 390px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .collections-section {
+        padding: 28px 16px 45px;
+    }
+
+    .collections-heading {
+        margin-bottom: 25px;
+    }
+
+    .collections-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.7px;
+    }
+
+    .collections-title {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .title-accent {
+        margin-left: 4px;
+    }
+
+    .collections-description {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .collections-grid {
+        gap: 15px;
+    }
+
+    .collection-card {
+        height: 420px;
+    }
+
+    .collection-card-content {
+        left: 22px;
+        right: 20px;
+        bottom: 25px;
+    }
+
+    .collection-card-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+    .collection-card-content h3 {
+        font-size: 40px;
+        margin-bottom: 9px;
+    }
+
+    .collection-card-description {
+        max-width: 290px;
+        font-size: 11px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .collection-link {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+        gap: 12px;
+    }
+
+    .collection-arrow {
+        width: 32px;
+        height: 32px;
+    }
+
+    .collection-card-number {
+        top: 18px;
+        right: 19px;
+        font-size: 15px;
+    }
+
+    .collections-bottom-note {
+        gap: 9px;
+        margin-top: 25px;
+        font-size: 7px;
+        letter-spacing: 1.4px;
+    }
+
+    .collections-note-line {
+        width: 22px;
+    }
+
+}
+
+
+/* ==========================================
+   ÉLORA SKIN — RESPONSIVE STYLES
+   FEATURED PRODUCTS SECTION
+========================================== */
+
+
+/* TABLETS AND SMALL LAPTOPS */
+@media screen and (max-width: 1100px) {
+
+    .featured-section {
+        padding: 70px 30px;
+    }
+
+    .featured-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 17px;
+    }
+
+    .product-information {
+        padding: 15px 12px;
+    }
+
+}
+
+
+/* TABLETS AND MOBILE */
+@media screen and (max-width: 768px) {
+
+    .featured-section {
+        padding: 55px 22px;
+    }
+
+    .featured-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 22px;
+        margin-bottom: 30px;
+    }
+
+    .featured-heading h2 {
+        font-size: 45px;
+    }
+
+    .featured-intro {
+        font-size: 12px;
+    }
+
+    .featured-view-all {
+        font-size: 8px;
+    }
+
+    .featured-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .featured-filters {
+        gap: 20px;
+    }
+
+    .featured-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 13px;
+    }
+
+    .product-image-box {
+        aspect-ratio: 1 / 1.05;
+    }
+
+    .product-information {
+        padding: 13px 11px;
+    }
+
+    .product-name {
+        font-size: 15px;
+        min-height: 40px;
+    }
+
+    .product-price {
+        font-size: 12px;
+    }
+
+    .product-add-button {
+        min-height: 37px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .featured-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    .featured-section {
+        padding: 43px 15px;
+    }
+
+    .featured-heading h2 {
+        font-size: 37px;
+        line-height: 1.17;
+    }
+
+    .featured-eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.7px;
+    }
+
+    .featured-intro {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .featured-filters {
+        gap: 15px;
+    }
+
+    .product-filter {
+        font-size: 8px;
+        letter-spacing: .9px;
+    }
+
+    .featured-count {
+        font-size: 7px;
+    }
+
+    .featured-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px 10px;
+    }
+
+    .product-image-box {
+        aspect-ratio: 1 / 1.08;
+    }
+
+    .product-photo {
+        padding: 9px;
+    }
+
+    .product-category-tag {
+        top: 8px;
+        left: 8px;
+        padding: 6px 7px;
+        font-size: 6px;
+        letter-spacing: .6px;
+    }
+
+    .quick-add-button {
+        right: 8px;
+        bottom: 8px;
+        width: 32px;
+        height: 32px;
+        font-size: 10px;
+    }
+
+    .product-information {
+        padding: 11px 9px;
+    }
+
+    .product-brand {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .product-name {
+        min-height: 39px;
+        font-size: 13px;
+        line-height: 1.35;
+    }
+
+    .product-type {
+        font-size: 9px;
+        margin-bottom: 12px;
+    }
+
+    .product-card-bottom {
+        gap: 10px;
+        padding-top: 10px;
+    }
+
+    .product-price {
+        font-size: 11px;
+    }
+
+    .product-add-button {
+        min-height: 34px;
+        padding: 0 8px;
+        font-size: 6.5px;
+        letter-spacing: .7px;
+    }
+
+    .featured-bottom p {
+        font-size: 7px;
+        letter-spacing: 1.2px;
+    }
+
+    .featured-bottom a {
+        font-size: 8px;
+    }
+
+}
+
+
+/* VERY SMALL PHONES */
+@media screen and (max-width: 350px) {
+
+    .featured-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image-box {
+        aspect-ratio: 1 / .9;
+    }
+
+    .product-name {
+        min-height: auto;
+    }
+
+}
+
+
+/* ==========================================
+   ÉLORA EXPERIENCE — RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .experience-section {
+        padding: 90px 5%;
+    }
+
+    .experience-container {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 6%;
+    }
+
+    .experience-heading {
+        font-size: clamp(43px, 5.2vw, 64px);
+    }
+
+    .experience-description {
+        font-size: 12px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .experience-section {
+        padding: 75px 6%;
+    }
+
+    .experience-container {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .experience-copy {
+        max-width: 600px;
+    }
+
+    .experience-eyebrow {
+        margin-bottom: 25px;
+    }
+
+    .experience-heading {
+        font-size: clamp(45px, 9vw, 62px);
+        line-height: 1.12;
+        letter-spacing: -1.8px;
+        margin-bottom: 23px;
+    }
+
+    .experience-description {
+        max-width: 540px;
+        font-size: 13px;
+        line-height: 1.9;
+        margin-bottom: 28px;
+    }
+
+    .experience-note {
+        margin-top: 35px;
+    }
+
+    .experience-visual {
+        width: 100%;
+        max-width: 600px;
+        justify-self: center;
+    }
+
+    .experience-image-frame {
+        aspect-ratio: 4 / 4.5;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .experience-section {
+        padding: 62px 6%;
+    }
+
+    .experience-container {
+        gap: 35px;
+    }
+
+    .experience-heading {
+        font-size: 43px;
+        line-height: 1.12;
+        letter-spacing: -1px;
+    }
+
+    .experience-description {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .experience-button {
+        min-width: 225px;
+        min-height: 52px;
+        padding: 0 18px;
+        font-size: 8px;
+    }
+
+    .experience-image-caption {
+        font-size: 7px;
+        letter-spacing: 1.2px;
+    }
+
+    .experience-note {
+        margin-top: 30px;
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .featured-section {
+        padding-bottom: 40px !important;
+    }
+
+    .experience-section {
+        padding-top: 45px !important;
+    }
+
+}
+
+
+/* ==========================================
+   TESTIMONIALS RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1000px) {
+    .testimonials-section {
+        padding: 65px 5% 75px;
+    }
+
+    .testimonials-container {
+        gap: 5%;
+    }
+
+    .testimonial-stack {
+        height: 370px;
+    }
+
+    .testimonial-card {
+        padding: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-section {
+        padding: 55px 6% 65px;
+    }
+
+    .testimonials-container {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .testimonials-intro {
+        max-width: 540px;
+    }
+
+    .testimonials-intro h2 {
+        font-size: clamp(36px, 8vw, 48px);
+    }
+
+    .testimonials-intro > p {
+        font-size: 13px;
+    }
+
+    .testimonial-instructions {
+        margin-top: 22px;
+    }
+
+    .testimonials-display {
+        max-width: 520px;
+        width: 100%;
+    }
+
+    .testimonial-stack {
+        height: 355px;
+    }
+
+    .testimonial-card {
+        padding: 30px;
+    }
+
+    .testimonial-review {
+        font-size: 22px;
+    }
+
+    .testimonial-controls {
+        margin-top: 37px;
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonials-section {
+        padding: 45px 5% 55px;
+    }
+
+    .testimonials-container {
+        gap: 30px;
+    }
+
+    .testimonials-eyebrow {
+        font-size: 9px;
+        margin-bottom: 17px;
+    }
+
+    .testimonials-intro h2 {
+        font-size: 36px;
+    }
+
+    .testimonial-stack {
+        height: 340px;
+    }
+
+    .testimonial-card {
+        padding: 25px 22px;
+    }
+
+    .testimonial-quote-icon {
+        font-size: 55px;
+    }
+
+    .testimonial-review {
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .testimonial-stars {
+        font-size: 10px;
+    }
+
+    .testimonial-controls {
+        margin-top: 34px;
+    }
+
+    .testimonial-next {
+        padding: 12px 14px;
+        gap: 11px;
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .testimonial-card,
+    .testimonial-next,
+    .testimonial-next i {
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================
+   NEWSLETTER RESPONSIVENESS
+========================================== */
+
+@media (max-width: 768px) {
+    .newsletter-section {
+        padding: 60px 6% 65px;
+    }
+
+    .newsletter-content h2 {
+        font-size: 46px;
+    }
+
+    .newsletter-description {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .newsletter-section {
+        padding: 50px 5% 55px;
+    }
+
+    .newsletter-eyebrow {
+        font-size: 9px;
+        margin-bottom: 16px;
+    }
+
+    .newsletter-content h2 {
+        font-size: 39px;
+    }
+
+    .newsletter-description {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        padding: 15px 12px;
+        text-align: center;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+
+/* ==========================================
+   FOOTER RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .site-footer {
+        padding: 55px 5% 0;
+    }
+
+    .footer-main {
+        grid-template-columns: 1.2fr 1fr 1fr;
+        gap: 40px 30px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        max-width: 420px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .site-footer {
+        padding: 45px 7% 0;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 22px;
+        padding-bottom: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        font-size: 25px;
+    }
+
+    .footer-brand > p {
+        max-width: 300px;
+    }
+
+    .footer-column h3 {
+        font-size: 9px;
+    }
+
+    .footer-column > a {
+        font-size: 10px;
+    }
+
+    .footer-social-column {
+        grid-column: 1 / -1;
+    }
+
+    .footer-social-column > p {
+        max-width: 260px;
+    }
+
+    .footer-bottom {
+        padding: 22px 0 25px;
+        gap: 13px;
+    }
+
+    .footer-legal-links {
+        gap: 9px 7px;
+        max-width: 360px;
+    }
+
+    .footer-legal-links a {
+        font-size: 9px;
+    }
+
+    .footer-copyright {
+        font-size: 9px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .footer-main {
+        column-gap: 15px;
+    }
+
+    .footer-column > a {
+        font-size: 9px;
+    }
+
+    .footer-socials {
+        gap: 9px;
+    }
+
+}
+
+
+/* =========================================
+   SHOP ALL — RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .shop-all-section {
+        width: calc(100% - 70px);
+    }
+
+    .shop-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 20px;
+        row-gap: 35px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .shop-all-section {
+        width: calc(100% - 40px);
+        padding: 32px 0 60px;
+    }
+
+    .shop-search-area {
+        margin-bottom: 28px;
+    }
+
+    .shop-search-box {
+        min-height: 52px;
+        padding: 0 15px;
+    }
+
+    .shop-search-box input {
+        height: 50px;
+        font-size: 13px;
+    }
+
+    .shop-toolbar {
+        align-items: center;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+    }
+
+    .shop-results-count {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .shop-sort-control {
+        gap: 6px;
+    }
+
+    .shop-sort-control label {
+        font-size: 9px;
+    }
+
+    .shop-sort-control select {
+        min-width: 125px;
+        max-width: 145px;
+        padding: 8px 5px;
+        font-size: 10px;
+    }
+
+    .shop-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 14px;
+        row-gap: 30px;
+    }
+
+    .shop-product-information {
+        padding-top: 12px;
+    }
+
+    .shop-product-brand {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .shop-product-name {
+        min-height: 40px;
+        font-size: 14px;
+    }
+
+    .shop-product-type {
+        margin: 5px 0 11px;
+        font-size: 10px;
+    }
+
+    .shop-product-price {
+        font-size: 13px;
+    }
+
+    .shop-add-button {
+        min-height: 39px;
+        padding: 0 10px;
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .shop-quick-add {
+        right: 9px;
+        bottom: 9px;
+        width: 34px;
+        height: 34px;
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .shop-all-section {
+        width: calc(100% - 28px);
+        padding-top: 25px;
+        padding-bottom: 45px;
+    }
+
+    .shop-search-area {
+        margin-bottom: 23px;
+    }
+
+    .shop-search-box {
+        gap: 10px;
+        min-height: 48px;
+    }
+
+    .shop-search-box input {
+        height: 46px;
+        font-size: 12px;
+    }
+
+    .shop-toolbar {
+        gap: 8px;
+        margin-bottom: 17px;
+    }
+
+    .shop-results-count {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .shop-sort-control label {
+        display: none;
+    }
+
+    .shop-sort-control select {
+        min-width: 118px;
+        max-width: 125px;
+        font-size: 9px;
+    }
+
+    .shop-products-grid {
+        column-gap: 11px;
+        row-gap: 25px;
+    }
+
+    .shop-product-image {
+        aspect-ratio: 0.82 / 1;
+    }
+
+    .shop-product-information {
+        padding-top: 10px;
+    }
+
+    .shop-product-name {
+        min-height: 38px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .shop-product-type {
+        font-size: 9px;
+    }
+
+    .shop-product-price {
+        font-size: 12px;
+    }
+
+    .shop-add-button {
+        min-height: 36px;
+        padding: 0 8px;
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .shop-add-button i {
+        font-size: 10px;
+    }
+
+}
+
+@media (max-width: 340px) {
+
+    .shop-products-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .shop-product-image {
+        aspect-ratio: 1 / 1;
+    }
+
+    .shop-product-name {
+        min-height: auto;
+    }
+
+}
+
+/* =========================================
+   FACE CARE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1100px) {
+    .face-care-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 38px 22px;
+    }
+
+    .face-care-section {
+        width: min(100% - 70px, 1440px);
+    }
+}
+
+@media (max-width: 768px) {
+    .face-care-section {
+        width: min(100% - 36px, 600px);
+        padding: 48px 0 65px;
+    }
+
+    .face-care-intro {
+        margin-bottom: 30px;
+    }
+
+    .face-care-intro h1 {
+        font-size: clamp(30px, 7vw, 40px);
+    }
+
+    .face-care-intro > p:last-child {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .face-care-search-area {
+        margin-bottom: 30px;
+    }
+
+    .face-care-search-box {
+        min-height: 49px;
+    }
+
+    .face-care-search-box input {
+        height: 47px;
+        font-size: 12px;
+    }
+
+    .face-care-toolbar {
+        align-items: flex-end;
+        margin-bottom: 20px;
+    }
+
+    .face-care-sort-control {
+        gap: 7px;
+    }
+
+    .face-care-sort-control label {
+        font-size: 9px;
+    }
+
+    .face-care-sort-control select {
+        min-width: 125px;
+        max-width: 145px;
+        padding: 8px 6px;
+        font-size: 10px;
+    }
+
+    .face-care-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 14px;
+    }
+
+    .face-care-product-info {
+        padding-top: 12px;
+    }
+
+    .face-care-product-name {
+        min-height: 40px;
+        font-size: 14px;
+    }
+
+    .face-care-product-brand {
+        font-size: 9px;
+    }
+
+    .face-care-product-type {
+        font-size: 10px;
+    }
+
+    .face-care-product-price {
+        font-size: 12px;
+    }
+
+    .face-care-add-button {
+        min-height: 40px;
+        font-size: 9px;
+    }
+
+    .face-care-quick-add {
+        right: 9px;
+        bottom: 9px;
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .face-care-section {
+        width: calc(100% - 26px);
+    }
+
+    .face-care-toolbar {
+        gap: 8px;
+    }
+
+    .face-care-results-count {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .face-care-sort-control label {
+        display: none;
+    }
+
+    .face-care-sort-control select {
+        min-width: 118px;
+    }
+
+    .face-care-products-grid {
+        gap: 28px 11px;
+    }
+
+    .face-care-product-name {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   BODY CARE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .body-care-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 38px 22px;
+    }
+
+    .body-care-section {
+        width: min(100% - 70px, 1440px);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .body-care-section {
+        width: min(100% - 36px, 600px);
+        padding: 48px 0 65px;
+    }
+
+    .body-care-intro {
+        margin-bottom: 30px;
+    }
+
+    .body-care-intro h1 {
+        font-size: clamp(30px, 7vw, 40px);
+    }
+
+    .body-care-intro > p:last-child {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .body-care-search-area {
+        margin-bottom: 30px;
+    }
+
+    .body-care-search-box {
+        min-height: 49px;
+    }
+
+    .body-care-search-box input {
+        height: 47px;
+        font-size: 12px;
+    }
+
+    .body-care-toolbar {
+        margin-bottom: 20px;
+    }
+
+    .body-care-sort-control {
+        gap: 7px;
+    }
+
+    .body-care-sort-control label {
+        font-size: 9px;
+    }
+
+    .body-care-sort-control select {
+        min-width: 125px;
+        max-width: 145px;
+        padding: 8px 6px;
+        font-size: 10px;
+    }
+
+    .body-care-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 14px;
+    }
+
+    .body-care-product-info {
+        padding-top: 12px;
+    }
+
+    .body-care-product-name {
+        min-height: 40px;
+        font-size: 14px;
+    }
+
+    .body-care-product-brand {
+        font-size: 9px;
+    }
+
+    .body-care-product-type {
+        font-size: 10px;
+    }
+
+    .body-care-product-price {
+        font-size: 12px;
+    }
+
+    .body-care-add-button {
+        min-height: 40px;
+        font-size: 9px;
+    }
+
+    .body-care-quick-add {
+        right: 9px;
+        bottom: 9px;
+        width: 34px;
+        height: 34px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .body-care-section {
+        width: calc(100% - 26px);
+    }
+
+    .body-care-sort-control label {
+        display: none;
+    }
+
+    .body-care-sort-control select {
+        min-width: 118px;
+    }
+
+    .body-care-products-grid {
+        gap: 28px 11px;
+    }
+
+    .body-care-product-name {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   ABOUT US - RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .about-hero {
+        gap: 35px;
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .about-story,
+    .about-curation {
+        width: calc(100% - 100px);
+        gap: 55px;
+    }
+
+    .about-values {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .about-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        min-height: auto;
+        padding: 65px 25px 45px;
+    }
+
+    .about-hero-content {
+        max-width: 600px;
+        padding: 0;
+        text-align: center;
+    }
+
+    .about-hero-content h1 {
+        font-size: clamp(38px, 8vw, 50px);
+    }
+
+    .about-hero-content > p:not(.about-eyebrow) {
+        margin-right: auto;
+        margin-left: auto;
+        font-size: 13px;
+    }
+
+    .about-hero-image {
+        height: 390px;
+    }
+
+
+    /* STORY */
+
+    .about-story {
+        grid-template-columns: 1fr;
+        width: calc(100% - 50px);
+        gap: 25px;
+        padding: 75px 0;
+    }
+
+    .about-story-heading h2 {
+        font-size: 37px;
+    }
+
+    .about-story-text p {
+        font-size: 13px;
+    }
+
+
+    /* QUOTE */
+
+    .about-quote {
+        min-height: 300px;
+        padding: 65px 25px;
+    }
+
+    .about-quote h2 {
+        font-size: 29px;
+    }
+
+
+    /* CURATION */
+
+    .about-curation {
+        grid-template-columns: 1fr;
+        width: calc(100% - 50px);
+        gap: 35px;
+        padding: 75px 0;
+    }
+
+    .about-curation-image {
+        height: 380px;
+    }
+
+    .about-curation-content h2 {
+        font-size: 38px;
+    }
+
+
+    /* VALUES */
+
+    .about-values {
+        padding: 75px 25px;
+    }
+
+    .about-values-heading {
+        margin-bottom: 35px;
+    }
+
+    .about-values-heading h2 {
+        font-size: 36px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .about-value-card {
+        min-height: 235px;
+        padding: 27px 19px;
+    }
+
+    .about-value-card h3 {
+        font-size: 17px;
+    }
+
+    .about-value-card p {
+        font-size: 11px;
+    }
+
+
+    /* PROMISE */
+
+    .about-promise {
+        min-height: auto;
+        padding: 80px 25px;
+    }
+
+    .about-promise-content h2 {
+        font-size: 42px;
+    }
+
+
+    /* FINAL CTA */
+
+    .about-final-cta {
+        padding: 70px 25px;
+    }
+
+    .about-final-cta h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .about-hero {
+        padding: 50px 20px 35px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .about-hero-content > p:not(.about-eyebrow) {
+        font-size: 12px;
+    }
+
+    .about-hero-image {
+        height: 300px;
+    }
+
+    .about-story {
+        width: calc(100% - 40px);
+        padding: 60px 0;
+    }
+
+    .about-story-heading h2 {
+        font-size: 32px;
+    }
+
+    .about-quote {
+        padding: 55px 20px;
+    }
+
+    .about-quote h2 {
+        font-size: 25px;
+    }
+
+    .about-curation {
+        width: calc(100% - 40px);
+        padding: 60px 0;
+    }
+
+    .about-curation-image {
+        height: 300px;
+    }
+
+    .about-curation-content h2 {
+        font-size: 33px;
+    }
+
+    .about-values {
+        padding: 60px 18px;
+    }
+
+    .about-values-heading h2 {
+        font-size: 31px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .about-value-card {
+        min-height: auto;
+        padding: 28px 23px;
+    }
+
+    .about-value-card p {
+        max-width: 300px;
+        font-size: 12px;
+    }
+
+    .about-promise {
+        padding: 65px 20px;
+    }
+
+    .about-promise-content h2 {
+        font-size: 35px;
+    }
+
+    .about-final-cta {
+        padding: 60px 20px;
+    }
+
+    .about-final-cta h2 {
+        font-size: 30px;
+    }
+
+    .about-button {
+        min-height: 46px;
+        padding: 0 18px;
+        font-size: 9px;
+    }
+}
+
+
+/* =========================================
+   CONTACT PAGE — RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        padding: 85px 8%;
+        min-height: 480px;
+    }
+
+    .contact-hero-decoration {
+        right: 5%;
+        width: 250px;
+        height: 250px;
+        opacity: .6;
+    }
+
+    .contact-hero-decoration span {
+        font-size: 110px;
+    }
+
+    .contact-intro {
+        padding: 80px 8% 50px;
+        gap: 35px;
+    }
+
+    .contact-options {
+        padding: 0 8% 80px;
+        gap: 13px;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
+    .contact-form-section {
+        padding: 80px 8%;
+        gap: 45px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .contact-hero {
+        min-height: 490px;
+        padding: 75px 7%;
+        align-items: flex-start;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(43px, 12vw, 59px);
+        letter-spacing: -1.5px;
+    }
+
+    .contact-hero-content > p:not(.contact-eyebrow) {
+        font-size: 12px;
+        max-width: 310px;
+    }
+
+    .contact-hero-decoration {
+        width: 190px;
+        height: 190px;
+        right: -65px;
+        top: auto;
+        bottom: -45px;
+        transform: none;
+        opacity: .45;
+    }
+
+    .contact-hero-decoration span {
+        font-size: 85px;
+    }
+
+    .contact-intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 65px 7% 38px;
+    }
+
+    .contact-intro h2,
+    .contact-form-intro h2,
+    .contact-closing h2 {
+        font-size: 36px;
+    }
+
+    .contact-intro-text p {
+        font-size: 12px;
+    }
+
+    .contact-options {
+        grid-template-columns: 1fr;
+        padding: 0 7% 65px;
+        gap: 13px;
+    }
+
+    .contact-card {
+        padding: 30px 25px;
+    }
+
+    .contact-card > p:not(.contact-card-label) {
+        min-height: auto;
+    }
+
+    .contact-form-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 70px 7%;
+    }
+
+    .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-field input,
+    .contact-field select,
+    .contact-field textarea {
+        font-size: 13px;
+    }
+
+    .contact-submit-button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .contact-closing {
+        padding: 75px 7%;
+    }
+}

@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Shopping Bag | ÉLORA SKIN</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="cart-responsive.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>
+            A LITTLE LUXURY FOR YOUR EVERYDAY SKINCARE ROUTINE
+            <span>✦</span>
+            SHOP YOUR FAVOURITES TODAY
+        </p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="header-main">
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mainNavigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="shop.html"
+               class="header-icon desktop-search"
+               aria-label="Search products">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="index.html" class="brand-logo">
+                ÉLORA SKIN
+            </a>
+
+            <div class="header-actions">
+
+                <a href="shop.html"
+                   class="header-icon mobile-search"
+                   aria-label="Search products">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="cart.html"
+                   class="header-icon shopping-bag-icon"
+                   aria-label="Shopping bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <nav class="main-navigation"
+             id="mainNavigation"
+             aria-label="Main navigation">
+
+            <a href="index.html">HOME</a>
+            <a href="shop.html">SHOP ALL</a>
+            <a href="face-care.html">FACE CARE</a>
+            <a href="body-care.html">BODY CARE</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- CART PAGE -->
+    <main class="cart-page">
+
+        <section class="cart-heading">
+
+            <p class="cart-eyebrow">YOUR ÉLORA SELECTION</p>
+
+            <h1>Your Shopping <span>Bag.</span></h1>
+
+            <p class="cart-heading-description">
+                A few beautiful choices for your everyday skincare routine.
+            </p>
+
+            <div class="cart-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Shopping Bag</span>
+            </div>
+
+        </section>
+
+
+
+        <section class="cart-content">
+
+            <!-- LEFT: CART ITEMS -->
+            <div class="cart-items-section">
+
+                <div class="cart-items-heading">
+
+                    <div>
+                        <p class="cart-section-eyebrow">YOUR SELECTION</p>
+                        <h2>Shopping Bag</h2>
+                    </div>
+
+                    <p class="cart-items-total">
+                        <span id="cartItemCount">0</span> ITEMS
+                    </p>
+
+                </div>
+
+
+                <!-- JavaScript renders cart products here -->
+                <div class="cart-items-list" id="cartItemsList"></div>
+
+
+                <!-- EMPTY CART -->
+                <div class="empty-cart" id="emptyCart" hidden>
+
+                    <div class="empty-cart-icon">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+
+                    <h2>Your bag is waiting.</h2>
+
+                    <p>
+                        You haven't added anything to your bag yet.
+                        Discover skincare favourites selected for your routine.
+                    </p>
+
+                    <a href="shop.html" class="empty-cart-button">
+                        EXPLORE THE SHOP
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <a href="shop.html" class="continue-shopping">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    CONTINUE SHOPPING
+                </a>
+
+            </div>
+
+
+
+            <!-- RIGHT: ORDER SUMMARY -->
+            <aside class="cart-summary">
+
+                <div class="summary-heading">
+                    <p class="cart-section-eyebrow">ALMOST YOURS</p>
+                    <h2>Order Summary</h2>
+                </div>
+
+
+                <div class="summary-line">
+                    <span>Items</span>
+                    <span id="summaryItemCount">0</span>
+                </div>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₦0</span>
+                </div>
+
+                <div class="summary-line delivery-line">
+                    <span>Delivery</span>
+                    <span>Confirmed on WhatsApp</span>
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <div class="summary-total">
+                    <span>Estimated Total</span>
+                    <strong id="cartTotal">₦0</strong>
+                </div>
+
+                <p class="delivery-disclaimer">
+                    Delivery fees and arrangements will be confirmed
+                    with you before your order is finalised.
+                </p>
+
+
+                <!-- ORDER NOTES -->
+                <div class="order-notes">
+
+                    <label for="orderNotes">ORDER NOTES</label>
+
+                    <textarea
+                        id="orderNotes"
+                        rows="4"
+                        placeholder="Any delivery instructions or special requests?"
+                    ></textarea>
+
+                </div>
+
+
+                <button type="button"
+                        class="checkout-button"
+                        id="checkoutButton">
+
+                    PROCEED TO CHECKOUT
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </button>
+
+
+                <div class="checkout-note">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Order confirmation through WhatsApp</span>
+                </div>
+
+
+                <div class="summary-bottom-note">
+                    <span>✦</span>
+                    THANK YOU FOR SHOPPING ÉLORA SKIN
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+<!-- =====================================
+     ÉLORA SKIN FOOTER
+===================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">ÉLORA SKIN</a>
+
+            <p>
+                Thoughtfully curated skincare and beauty essentials
+                to make every day feel a little more beautiful.
+            </p>
+
+            <a
+                href="https://wa.me/2347025472886"
+                class="footer-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                Chat with us
+            </a>
+        </div>
+
+        <!-- EXPLORE -->
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop All</a>
+            <a href="face-care.html">Face Care</a>
+            <a href="body-care.html">Body Care</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- CUSTOMER CARE -->
+        <div class="footer-column">
+            <h3>CUSTOMER CARE</h3>
+
+            <a href="shipping-policy.html">Shipping & Delivery</a>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <a href="cancellation-policy.html">Order Cancellation</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="footer-column footer-social-column">
+            <h3>FOLLOW ÉLORA</h3>
+
+            <p>
+                A little beauty inspiration, wherever you are.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="index.html" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="index.html" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="index.html" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a href="index.html" aria-label="Pinterest">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+
+        <p class="footer-copyright">
+            © 2026 ÉLORA SKIN. All rights reserved.
+        </p>
+
+        <div class="footer-legal-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <span>·</span>
+            <a href="terms.html">Terms & Conditions</a>
+            <span>·</span>
+            <a href="shipping-policy.html">Shipping Policy</a>
+            <span>·</span>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <span>·</span>
+            <a href="cancellation-policy.html">Cancellation Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+   
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+</html>

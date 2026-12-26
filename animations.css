@@ -1,0 +1,1507 @@
+/* HEADER ANIMATIONS */
+
+@keyframes headerReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.site-header {
+    animation: headerReveal 0.7s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-header {
+        animation: none;
+    }
+
+    .header-icon,
+    .main-navigation a {
+        transition: none;
+    }
+}
+
+
+/* ================================
+   HERO ANIMATIONS
+================================ */
+
+@keyframes heroTextReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-eyebrow {
+    animation: heroTextReveal 1s ease both;
+}
+
+.hero-content h1 {
+    animation: heroTextReveal 1.2s ease 0.15s both;
+}
+
+.hero-description {
+    animation: heroTextReveal 1.2s ease 0.3s both;
+}
+
+.hero-button {
+    animation: heroTextReveal 1.2s ease 0.45s both;
+}
+
+.hero-scroll {
+    animation: heroTextReveal 1.2s ease 0.7s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-eyebrow,
+    .hero-content h1,
+    .hero-description,
+    .hero-button,
+    .hero-scroll {
+        animation: none;
+    }
+}
+
+/* =========================================
+   ELORA EDITORIAL ANIMATIONS
+========================================= */
+
+/* Initial states are activated by JavaScript */
+
+.beauty-edit-section.motion-ready .reveal-fall {
+    opacity: 0;
+    transform: translateY(-65px);
+}
+
+.beauty-edit-section.motion-ready .reveal-side {
+    opacity: 0;
+    transform: translateX(-75px);
+}
+
+/* Falling text and content */
+
+.beauty-edit-section.is-visible .reveal-fall {
+    animation: fallIntoPlace 0.9s cubic-bezier(.2,.75,.25,1) forwards;
+}
+
+/* Side entrance */
+
+.beauty-edit-section.is-visible .reveal-side {
+    animation: slideIntoPlace 1.1s cubic-bezier(.2,.75,.25,1) forwards;
+}
+
+/* Stagger the text */
+
+.beauty-edit-section.is-visible .edit-eyebrow {
+    animation-delay: 0.15s;
+}
+
+.beauty-edit-section.is-visible .edit-heading .heading-line:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.beauty-edit-section.is-visible .edit-heading .heading-line:nth-child(2) {
+    animation-delay: 0.48s;
+}
+
+.beauty-edit-section.is-visible .edit-heading .heading-line:nth-child(3) {
+    animation-delay: 0.66s;
+}
+
+.beauty-edit-section.is-visible .edit-description {
+    animation-delay: 0.85s;
+}
+
+.beauty-edit-section.is-visible .edit-button {
+    animation-delay: 1s;
+}
+
+.beauty-edit-section.is-visible .edit-bottom-note {
+    animation-delay: 1.15s;
+}
+
+/* Falling entrance */
+
+@keyframes fallIntoPlace {
+    0% {
+        opacity: 0;
+        transform: translateY(-65px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(7px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Side entrance */
+
+@keyframes slideIntoPlace {
+    from {
+        opacity: 0;
+        transform: translateX(-75px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Decorative floating movement */
+
+@keyframes starFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-13px) rotate(12deg);
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .beauty-edit-section.motion-ready .reveal-fall,
+    .beauty-edit-section.motion-ready .reveal-side {
+        opacity: 1;
+        transform: none;
+    }
+
+    .beauty-edit-section.is-visible .reveal-fall,
+    .beauty-edit-section.is-visible .reveal-side {
+        animation: none;
+    }
+
+    .floating-star {
+        animation: none;
+    }
+
+    .beauty-edit-visual img,
+    .edit-button,
+    .edit-button i {
+        transition: none;
+    }
+
+}
+
+
+/* =================================
+   COLLECTIONS ANIMATIONS
+================================= */
+
+/* Initial hidden states */
+
+.collections-section.motion-ready .collection-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.collections-section.motion-ready .body-care-card .collection-image-wrap {
+    clip-path: inset(0 100% 0 0);
+}
+
+.collections-section.motion-ready .face-care-card .collection-image-wrap {
+    clip-path: inset(0 0 0 100%);
+}
+
+.collections-section.motion-ready .collection-card-content {
+    opacity: 0;
+    transform: translateY(35px);
+}
+
+
+/* When section enters the screen */
+
+.collections-section.is-visible .collection-reveal {
+    animation: collectionTextReveal .8s cubic-bezier(.2, .7, .25, 1) forwards;
+}
+
+.collections-section.is-visible .collections-eyebrow {
+    animation-delay: .1s;
+}
+
+.collections-section.is-visible .collections-title .title-line:first-child {
+    animation-delay: .25s;
+}
+
+.collections-section.is-visible .collections-title .title-line:last-child {
+    animation-delay: .4s;
+}
+
+.collections-section.is-visible .collections-description {
+    animation-delay: .55s;
+}
+
+
+/* Body Care reveals from left */
+
+.collections-section.is-visible .body-care-card .collection-image-wrap {
+    animation: revealFromLeft 1.1s cubic-bezier(.7, 0, .2, 1) forwards;
+}
+
+
+/* Face Care reveals from right */
+
+.collections-section.is-visible .face-care-card .collection-image-wrap {
+    animation: revealFromRight 1.1s cubic-bezier(.7, 0, .2, 1) forwards;
+    animation-delay: .18s;
+}
+
+
+/* Card text appears after image reveal */
+
+.collections-section.is-visible .body-care-card .collection-card-content {
+    animation: collectionCardText .8s ease forwards;
+    animation-delay: .65s;
+}
+
+.collections-section.is-visible .face-care-card .collection-card-content {
+    animation: collectionCardText .8s ease forwards;
+    animation-delay: .85s;
+}
+
+.collections-section.is-visible .collections-bottom-note {
+    animation-delay: 1s;
+}
+
+
+/* KEYFRAMES */
+
+@keyframes collectionTextReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealFromLeft {
+    from {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@keyframes revealFromRight {
+    from {
+        clip-path: inset(0 0 0 100%);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+@keyframes collectionCardText {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .collections-section.motion-ready .collection-reveal,
+    .collections-section.motion-ready .collection-card-content {
+        opacity: 1;
+        transform: none;
+    }
+
+    .collections-section.motion-ready .body-care-card .collection-image-wrap,
+    .collections-section.motion-ready .face-care-card .collection-image-wrap {
+        clip-path: none;
+    }
+
+    .collections-section.is-visible .collection-reveal,
+    .collections-section.is-visible .collection-image-wrap,
+    .collections-section.is-visible .collection-card-content {
+        animation: none;
+    }
+
+    .collection-image,
+    .collection-arrow,
+    .collection-arrow i {
+        transition: none;
+    }
+
+}
+
+
+/* ==========================================
+   FEATURED PRODUCTS — PREMIUM ANIMATIONS
+========================================== */
+
+.featured-section.motion-ready .featured-heading-copy,
+.featured-section.motion-ready .featured-view-all,
+.featured-section.motion-ready .featured-toolbar,
+.featured-section.motion-ready .featured-bottom {
+    opacity: 0;
+    transform: translateY(28px);
+}
+
+.featured-section.motion-ready .featured-product-card {
+    opacity: 0;
+    transform: perspective(900px) translateY(55px) rotateX(7deg) scale(.96);
+    transform-origin: center bottom;
+}
+
+.featured-section.is-visible .featured-heading-copy {
+    animation: featuredHeadingEnter .9s cubic-bezier(.2, .75, .25, 1) forwards;
+}
+
+.featured-section.is-visible .featured-view-all {
+    animation: featuredHeadingEnter .9s cubic-bezier(.2, .75, .25, 1) .2s forwards;
+}
+
+.featured-section.is-visible .featured-toolbar {
+    animation: featuredHeadingEnter .8s ease .35s forwards;
+}
+
+.featured-section.is-visible .featured-product-card {
+    animation: featuredCardEnter .85s cubic-bezier(.2, .75, .25, 1) forwards;
+    animation-delay: calc(.12s + (var(--card-index) * .07s));
+}
+
+.featured-section.is-visible .featured-bottom {
+    animation: featuredHeadingEnter .8s ease 1.1s forwards;
+}
+
+
+/* PRODUCT IMAGE SHIMMER */
+
+.product-image-box::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        110deg,
+        transparent 25%,
+        rgba(255, 255, 255, .35) 48%,
+        transparent 70%
+    );
+    transform: translateX(-130%);
+}
+
+.featured-section.is-visible .featured-product-card:hover .product-image-box::after {
+    animation: productShimmer .9s ease;
+}
+
+
+@keyframes featuredHeadingEnter {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes featuredCardEnter {
+    0% {
+        opacity: 0;
+        transform: perspective(900px) translateY(55px) rotateX(7deg) scale(.96);
+    }
+
+    70% {
+        opacity: 1;
+        transform: perspective(900px) translateY(-5px) rotateX(-1deg) scale(1.01);
+    }
+
+    100% {
+        opacity: 1;
+        transform: perspective(900px) translateY(0) rotateX(0) scale(1);
+    }
+}
+
+@keyframes productShimmer {
+    from {
+        transform: translateX(-130%);
+    }
+
+    to {
+        transform: translateX(130%);
+    }
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .featured-section.motion-ready .featured-heading-copy,
+    .featured-section.motion-ready .featured-view-all,
+    .featured-section.motion-ready .featured-toolbar,
+    .featured-section.motion-ready .featured-bottom,
+    .featured-section.motion-ready .featured-product-card {
+        opacity: 1;
+        transform: none;
+    }
+
+    .featured-section.is-visible .featured-heading-copy,
+    .featured-section.is-visible .featured-view-all,
+    .featured-section.is-visible .featured-toolbar,
+    .featured-section.is-visible .featured-bottom,
+    .featured-section.is-visible .featured-product-card {
+        animation: none;
+    }
+
+    .product-image-box::after {
+        display: none;
+    }
+
+    .featured-product-card,
+    .product-photo,
+    .product-add-button,
+    .quick-add-button {
+        transition: none;
+    }
+
+}
+
+
+/* ==========================================
+   ÉLORA EXPERIENCE — PREMIUM ANIMATIONS
+========================================== */
+
+
+/* INITIAL STATES */
+
+.experience-section.motion-ready .experience-eyebrow,
+.experience-section.motion-ready .experience-heading,
+.experience-section.motion-ready .experience-description,
+.experience-section.motion-ready .experience-button,
+.experience-section.motion-ready .experience-note {
+
+    opacity: 0;
+    transform: translateY(32px);
+
+}
+
+
+/* IMAGE INITIAL STATE */
+
+.experience-section.motion-ready .experience-image-frame {
+    clip-path: inset(0 100% 0 0);
+}
+
+.experience-section.motion-ready .experience-image {
+    transform: scale(1.12);
+}
+
+
+/* TRANSITION SETTINGS */
+
+.experience-section .experience-eyebrow,
+.experience-section .experience-heading,
+.experience-section .experience-description,
+.experience-section .experience-button,
+.experience-section .experience-note {
+
+    transition:
+        opacity 0.85s ease,
+        transform 0.85s cubic-bezier(.2,.7,.2,1);
+
+}
+
+.experience-section .experience-image-frame {
+    transition:
+        clip-path 1.25s cubic-bezier(.77,0,.18,1);
+}
+
+.experience-section .experience-image {
+    transition:
+        transform 1.5s cubic-bezier(.2,.7,.2,1);
+}
+
+
+/* STAGGERED TEXT ENTRANCE */
+
+.experience-section.is-visible .experience-eyebrow {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.1s;
+}
+
+.experience-section.is-visible .experience-heading {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.25s;
+}
+
+.experience-section.is-visible .experience-description {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.4s;
+}
+
+.experience-section.is-visible .experience-button {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.55s;
+}
+
+.experience-section.is-visible .experience-note {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.65s;
+}
+
+
+/* IMAGE REVEAL */
+
+.experience-section.is-visible .experience-image-frame {
+    clip-path: inset(0 0 0 0);
+}
+
+.experience-section.is-visible .experience-image {
+    transform: scale(1);
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experience-section.motion-ready .experience-eyebrow,
+    .experience-section.motion-ready .experience-heading,
+    .experience-section.motion-ready .experience-description,
+    .experience-section.motion-ready .experience-button,
+    .experience-section.motion-ready .experience-note,
+    .experience-section.motion-ready .experience-image-frame,
+    .experience-section.motion-ready .experience-image {
+
+        opacity: 1;
+        transform: none;
+        clip-path: none;
+        transition: none;
+
+    }
+
+}
+
+
+/* ==========================================
+   TESTIMONIALS REVEAL ANIMATION
+========================================== */
+
+.testimonials-section .testimonials-intro,
+.testimonials-section .testimonials-display {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.9s cubic-bezier(.2,.7,.2,1);
+}
+
+.testimonials-section.is-visible .testimonials-intro {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.testimonials-section.is-visible .testimonials-display {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.2s;
+}
+
+.testimonial-card.card-entering {
+    animation: testimonialRise 0.55s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes testimonialRise {
+    from {
+        opacity: 0;
+        transform: translateY(55px) scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .testimonials-section .testimonials-intro,
+    .testimonials-section .testimonials-display {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .testimonial-card.card-entering {
+        animation: none;
+    }
+}
+
+
+/* NEWSLETTER CARD REVEAL */
+
+.newsletter-content {
+    opacity: 0;
+    transform: translateY(25px) scale(0.98);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.newsletter-section.is-visible .newsletter-content {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.newsletter-circle {
+    transform: scale(0.8);
+    transition: transform 1s ease;
+}
+
+.newsletter-section.is-visible .newsletter-circle {
+    transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .newsletter-content,
+    .newsletter-circle {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+/* ==========================================
+   FOOTER REVEAL ANIMATION
+========================================== */
+
+.footer-main > *,
+.footer-bottom {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.site-footer.is-visible .footer-main > * {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.site-footer.is-visible .footer-main > *:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.site-footer.is-visible .footer-main > *:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+.site-footer.is-visible .footer-main > *:nth-child(4) {
+    transition-delay: 0.3s;
+}
+
+.site-footer.is-visible .footer-bottom {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.25s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-main > *,
+    .footer-bottom {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+/* =========================================
+   SHOP ALL — ANIMATIONS
+========================================= */
+
+.shop-products-grid.products-loaded .shop-product-card {
+    animation: shopCardReveal 0.55s ease both;
+    animation-delay: var(--shop-delay, 0ms);
+}
+
+.shop-product-card {
+    will-change: transform, opacity;
+}
+
+.shop-product-image img {
+    will-change: transform;
+}
+
+.shop-search-box,
+.shop-sort-control,
+.shop-toolbar {
+    animation: shopInterfaceReveal 0.6s ease both;
+}
+
+.shop-sort-control {
+    animation-delay: 100ms;
+}
+
+.shop-toolbar {
+    animation-delay: 150ms;
+}
+
+@keyframes shopInterfaceReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .shop-products-grid.products-loaded .shop-product-card,
+    .shop-product-card,
+    .shop-product-image img,
+    .shop-search-box,
+    .shop-sort-control,
+    .shop-toolbar {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+
+}
+
+/* =========================================
+   FACE CARE PAGE ANIMATIONS
+========================================= */
+
+.face-care-intro {
+    animation: faceCareIntroReveal 0.8s ease both;
+}
+
+.face-care-search-area {
+    animation: faceCareSearchReveal 0.8s ease 0.12s both;
+}
+
+.face-care-toolbar {
+    animation: faceCareSearchReveal 0.8s ease 0.2s both;
+}
+
+@keyframes faceCareIntroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes faceCareSearchReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .face-care-intro,
+    .face-care-search-area,
+    .face-care-toolbar,
+    .face-care-products-grid.products-loaded
+    .face-care-product-card {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .face-care-product-image img,
+    .face-care-quick-add,
+    .face-care-add-button {
+        transition: none !important;
+    }
+}
+
+
+/* =========================================
+   BODY CARE PAGE ANIMATIONS
+========================================= */
+
+.body-care-intro {
+    animation: bodyCareIntroReveal 0.8s ease both;
+}
+
+.body-care-search-area {
+    animation: bodyCareSearchReveal 0.8s ease 0.12s both;
+}
+
+.body-care-toolbar {
+    animation: bodyCareSearchReveal 0.8s ease 0.2s both;
+}
+
+@keyframes bodyCareIntroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bodyCareSearchReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .body-care-intro,
+    .body-care-search-area,
+    .body-care-toolbar,
+    .body-care-products-grid.products-loaded
+    .body-care-product-card {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .body-care-product-image img,
+    .body-care-quick-add,
+    .body-care-add-button {
+        transition: none !important;
+    }
+}
+
+/* =====================================================
+   ÉLORA SKIN — ABOUT US PREMIUM SCROLL ANIMATIONS
+   ===================================================== */
+
+/* ---------- HERO: CINEMATIC ENTRANCE ---------- */
+
+.about-page .about-hero {
+    overflow: hidden;
+}
+
+.about-page .about-hero-image {
+    animation: aboutHeroImage 1.8s cubic-bezier(.2, .7, .2, 1) both;
+    transform-origin: center;
+}
+
+.about-page .about-hero-content > * {
+    opacity: 0;
+    animation: aboutHeroText 1s cubic-bezier(.2, .7, .2, 1) forwards;
+}
+
+.about-page .about-hero-content > *:nth-child(1) {
+    animation-delay: .25s;
+}
+
+.about-page .about-hero-content > *:nth-child(2) {
+    animation-delay: .45s;
+}
+
+.about-page .about-hero-content > *:nth-child(3) {
+    animation-delay: .7s;
+}
+
+.about-page .about-hero-content > *:nth-child(4) {
+    animation-delay: .9s;
+}
+
+/* ---------- GENERAL SCROLL REVEAL ---------- */
+
+.about-page .about-story,
+.about-page .about-quote,
+.about-page .about-curation,
+.about-page .about-values,
+.about-page .about-promise,
+.about-page .about-final-cta {
+    opacity: 0;
+    transform: translateY(65px);
+    transition:
+        opacity 1s ease,
+        transform 1.15s cubic-bezier(.16, 1, .3, 1);
+    will-change: opacity, transform;
+}
+
+.about-page .about-story.is-visible,
+.about-page .about-quote.is-visible,
+.about-page .about-curation.is-visible,
+.about-page .about-values.is-visible,
+.about-page .about-promise.is-visible,
+.about-page .about-final-cta.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------- OUR STORY: EDITORIAL TEXT REVEAL ---------- */
+
+.about-page .about-story-heading,
+.about-page .about-story-text {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .9s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-story.is-visible .about-story-heading {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .15s;
+}
+
+.about-page .about-story.is-visible .about-story-text {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .35s;
+}
+
+.about-page .about-story-text p {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+        opacity .8s ease,
+        transform .9s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-story.is-visible .about-story-text p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-page .about-story.is-visible .about-story-text p:nth-child(1) {
+    transition-delay: .45s;
+}
+
+.about-page .about-story.is-visible .about-story-text p:nth-child(2) {
+    transition-delay: .6s;
+}
+
+.about-page .about-story.is-visible .about-story-text p:nth-child(3) {
+    transition-delay: .75s;
+}
+
+/* ---------- BRAND QUOTE: SOFT SCALE REVEAL ---------- */
+
+.about-page .about-quote-content {
+    opacity: 0;
+    transform: scale(.92) translateY(30px);
+    transition:
+        opacity 1.1s ease,
+        transform 1.3s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-quote.is-visible .about-quote-content {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    transition-delay: .2s;
+}
+
+/* ---------- CURATION: IMAGE WIPE + TEXT SLIDE ---------- */
+
+.about-page .about-curation-image {
+    overflow: hidden;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 1.4s cubic-bezier(.77, 0, .18, 1);
+}
+
+.about-page .about-curation.is-visible .about-curation-image {
+    clip-path: inset(0 0 0 0);
+    transition-delay: .15s;
+}
+
+.about-page .about-curation-image img {
+    transform: scale(1.16);
+    transition: transform 1.8s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-curation.is-visible .about-curation-image img {
+    transform: scale(1);
+    transition-delay: .2s;
+}
+
+.about-page .about-curation-content {
+    opacity: 0;
+    transform: translateX(55px);
+    transition:
+        opacity 1s ease,
+        transform 1.2s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-curation.is-visible .about-curation-content {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: .45s;
+}
+
+/* ---------- VALUES: STAGGERED CARD ENTRANCE ---------- */
+
+.about-page .about-values-heading {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity .9s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-values.is-visible .about-values-heading {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .15s;
+}
+
+.about-page .about-value-card {
+    opacity: 0;
+    transform: translateY(55px) scale(.96);
+    transition:
+        opacity .8s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1),
+        box-shadow .4s ease;
+}
+
+.about-page .about-values.is-visible .about-value-card {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.about-page .about-values.is-visible .about-value-card:nth-child(1) {
+    transition-delay: .2s;
+}
+
+.about-page .about-values.is-visible .about-value-card:nth-child(2) {
+    transition-delay: .35s;
+}
+
+.about-page .about-values.is-visible .about-value-card:nth-child(3) {
+    transition-delay: .5s;
+}
+
+.about-page .about-values.is-visible .about-value-card:nth-child(4) {
+    transition-delay: .65s;
+}
+
+.about-page .about-value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(58, 42, 30, .09);
+}
+
+/* ---------- PROMISE: DRAMATIC TEXT ENTRANCE ---------- */
+
+.about-page .about-promise-content {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+        opacity 1s ease,
+        transform 1.2s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-promise.is-visible .about-promise-content {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .2s;
+}
+
+/* ---------- FINAL CTA: LAYERED ENTRANCE ---------- */
+
+.about-page .about-final-cta > * {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity .8s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-final-cta.is-visible > * {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about-page .about-final-cta.is-visible > *:nth-child(1) {
+    transition-delay: .15s;
+}
+
+.about-page .about-final-cta.is-visible > *:nth-child(2) {
+    transition-delay: .35s;
+}
+
+.about-page .about-final-cta.is-visible > *:nth-child(3) {
+    transition-delay: .55s;
+}
+
+/* ---------- SUBTLE IMAGE HOVER ---------- */
+
+.about-page .about-hero-image img,
+.about-page .about-curation-image img {
+    transition: transform 1.2s cubic-bezier(.16, 1, .3, 1);
+}
+
+.about-page .about-hero-image:hover img,
+.about-page .about-curation-image:hover img {
+    transform: scale(1.035);
+}
+
+/* ---------- KEYFRAMES ---------- */
+
+@keyframes aboutHeroImage {
+    from {
+        opacity: 0;
+        transform: scale(1.12);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes aboutHeroText {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* ---------- ACCESSIBILITY ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .about-page .about-story,
+    .about-page .about-quote,
+    .about-page .about-curation,
+    .about-page .about-values,
+    .about-page .about-promise,
+    .about-page .about-final-cta,
+    .about-page .about-story-heading,
+    .about-page .about-story-text,
+    .about-page .about-story-text p,
+    .about-page .about-quote-content,
+    .about-page .about-curation-image,
+    .about-page .about-curation-content,
+    .about-page .about-values-heading,
+    .about-page .about-value-card,
+    .about-page .about-promise-content,
+    .about-page .about-final-cta > * {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+        filter: none !important;
+    }
+}
+
+
+/* =========================================
+   ÉLORA SKIN — CONTACT PAGE ANIMATIONS
+========================================= */
+
+/* HERO ENTRANCE */
+
+.contact-page .contact-hero-content > * {
+    opacity: 0;
+    animation: contactHeroEntrance 1s cubic-bezier(.16, 1, .3, 1) forwards;
+}
+
+.contact-page .contact-hero-content > *:nth-child(1) {
+    animation-delay: .15s;
+}
+
+.contact-page .contact-hero-content > *:nth-child(2) {
+    animation-delay: .35s;
+}
+
+.contact-page .contact-hero-content > *:nth-child(3) {
+    animation-delay: .55s;
+}
+
+.contact-page .contact-hero-content > *:nth-child(4) {
+    animation-delay: .75s;
+}
+
+.contact-page .contact-hero-decoration {
+    animation: contactDecorationEntrance 1.8s ease both;
+}
+
+/* GENERAL SCROLL REVEAL */
+
+.contact-page .contact-intro,
+.contact-page .contact-options,
+.contact-page .contact-form-section,
+.contact-page .contact-closing {
+    opacity: 0;
+    transform: translateY(55px);
+    transition:
+        opacity 1s ease,
+        transform 1.15s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-intro.contact-visible,
+.contact-page .contact-options.contact-visible,
+.contact-page .contact-form-section.contact-visible,
+.contact-page .contact-closing.contact-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* INTRO — STAGGERED TEXT */
+
+.contact-page .contact-intro-heading,
+.contact-page .contact-intro-text {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .9s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-intro.contact-visible .contact-intro-heading {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .15s;
+}
+
+.contact-page .contact-intro.contact-visible .contact-intro-text {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: .4s;
+}
+
+/* CONTACT CARDS — STAGGERED REVEAL */
+
+.contact-page .contact-card {
+    opacity: 0;
+    transform: translateY(50px) scale(.96);
+    transition:
+        opacity .85s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1),
+        box-shadow .4s ease;
+}
+
+.contact-page .contact-options.contact-visible .contact-card {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.contact-page .contact-options.contact-visible .contact-card:nth-child(1) {
+    transition-delay: .15s;
+}
+
+.contact-page .contact-options.contact-visible .contact-card:nth-child(2) {
+    transition-delay: .35s;
+}
+
+.contact-page .contact-options.contact-visible .contact-card:nth-child(3) {
+    transition-delay: .55s;
+}
+
+/* CARD ICON MOVEMENT */
+
+.contact-page .contact-card-icon {
+    transition: transform .5s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-card:hover .contact-card-icon {
+    transform: rotate(-8deg) scale(1.12);
+}
+
+/* FORM — SLIDE-IN EFFECT */
+
+.contact-page .contact-form-intro {
+    opacity: 0;
+    transform: translateX(-45px);
+    transition:
+        opacity 1s ease,
+        transform 1.15s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-form {
+    opacity: 0;
+    transform: translateX(45px);
+    transition:
+        opacity 1s ease,
+        transform 1.15s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-form-section.contact-visible .contact-form-intro {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: .15s;
+}
+
+.contact-page .contact-form-section.contact-visible .contact-form {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: .35s;
+}
+
+/* FORM FIELD FOCUS */
+
+.contact-page .contact-field input,
+.contact-page .contact-field select,
+.contact-page .contact-field textarea {
+    transition:
+        border-color .35s ease,
+        background .35s ease,
+        box-shadow .35s ease;
+}
+
+.contact-page .contact-field input:focus,
+.contact-page .contact-field select:focus,
+.contact-page .contact-field textarea:focus {
+    box-shadow: 0 5px 18px rgba(100, 76, 53, .07);
+}
+
+/* CLOSING SECTION */
+
+.contact-page .contact-closing > * {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity .8s ease,
+        transform 1s cubic-bezier(.16, 1, .3, 1);
+}
+
+.contact-page .contact-closing.contact-visible > * {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contact-page .contact-closing.contact-visible > *:nth-child(1) {
+    transition-delay: .1s;
+}
+
+.contact-page .contact-closing.contact-visible > *:nth-child(2) {
+    transition-delay: .3s;
+}
+
+.contact-page .contact-closing.contact-visible > *:nth-child(3) {
+    transition-delay: .5s;
+}
+
+.contact-page .contact-closing.contact-visible > *:nth-child(4) {
+    transition-delay: .7s;
+}
+
+/* KEYFRAMES */
+
+@keyframes contactHeroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes contactDecorationEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(-50%) scale(.75) rotate(-15deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-50%) scale(1) rotate(0);
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .contact-page .contact-intro,
+    .contact-page .contact-options,
+    .contact-page .contact-form-section,
+    .contact-page .contact-closing,
+    .contact-page .contact-intro-heading,
+    .contact-page .contact-intro-text,
+    .contact-page .contact-card,
+    .contact-page .contact-form-intro,
+    .contact-page .contact-form,
+    .contact-page .contact-closing > * {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
+}

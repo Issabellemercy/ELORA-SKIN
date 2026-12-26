@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>A LITTLE LUXURY FOR YOUR EVERYDAY SKINCARE ROUTINE <span>✦</span> SHOP YOUR FAVOURITES TODAY</p>
+    </div>
+
+
+<header class="site-header">
+
+    <div class="header-main">
+
+        <!-- Mobile hamburger menu -->
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNavigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Desktop search -->
+        <a href="shop.html#shop-search"
+           class="header-icon desktop-search"
+           aria-label="Search products">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <!-- Brand logo -->
+        <a href="index.html" class="brand-logo">
+            ÉLORA SKIN
+        </a>
+
+        <!-- Header actions -->
+        <div class="header-actions">
+
+            <!-- Mobile search -->
+            <a href="shop.html#shop-search"
+               class="header-icon mobile-search"
+               aria-label="Search products">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <!-- Shopping bag -->
+            <a href="cart.html"
+               class="header-icon shopping-bag-icon"
+               aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-navigation" id="mainNavigation"
+         aria-label="Main navigation">
+
+        <a href="index.html">HOME</a>
+        <a href="shop.html" class="active">SHOP ALL</a>
+        <a href="face-care.html">FACE CARE</a>
+        <a href="body-care.html">BODY CARE</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+</header>
+
+
+
+<main class="shop-all-page">
+
+    <section class="shop-all-section" aria-label="Shop all products">
+
+        <!-- SEARCH -->
+        <div class="shop-search-area" id="shop-search">
+            <div class="shop-search-box">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+
+                <input
+                    type="search"
+                    id="shopSearchInput"
+                    placeholder="Search products or brands..."
+                    aria-label="Search products or brands"
+                    autocomplete="off"
+                >
+
+                <button
+                    type="button"
+                    id="clearShopSearch"
+                    class="shop-search-clear"
+                    aria-label="Clear search"
+                    hidden
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- PRODUCT TOOLBAR -->
+        <div class="shop-toolbar">
+            <p class="shop-results-count">
+            </p>
+
+            <div class="shop-sort-control">
+                <label for="shopSort">SORT BY</label>
+
+                <select id="shopSort">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div
+            class="shop-products-grid"
+            id="shopProductsGrid"
+            aria-live="polite"
+        ></div>
+
+        <!-- NO SEARCH RESULTS -->
+        <div class="shop-empty-state" id="shopEmptyState" hidden>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h2>No products found</h2>
+            <p>Try another product name or brand.</p>
+
+            <button type="button" id="resetShopSearch">
+                VIEW ALL PRODUCTS
+            </button>
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<!-- =====================================
+     ÉLORA SKIN FOOTER
+===================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">ÉLORA SKIN</a>
+
+            <p>
+                Thoughtfully curated skincare and beauty essentials
+                to make every day feel a little more beautiful.
+            </p>
+
+            <a
+                href="https://wa.me/2347025472886"
+                class="footer-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                Chat with us
+            </a>
+        </div>
+
+        <!-- EXPLORE -->
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop All</a>
+            <a href="face-care.html">Face Care</a>
+            <a href="body-care.html">Body Care</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- CUSTOMER CARE -->
+        <div class="footer-column">
+            <h3>CUSTOMER CARE</h3>
+
+            <a href="shipping-policy.html">Shipping & Delivery</a>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <a href="cancellation-policy.html">Order Cancellation</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="footer-column footer-social-column">
+            <h3>FOLLOW ÉLORA</h3>
+
+            <p>
+                A little beauty inspiration, wherever you are.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="index.html" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="index.html" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="index.html" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a href="index.html" aria-label="Pinterest">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+
+        <p class="footer-copyright">
+            © 2026 ÉLORA SKIN. All rights reserved.
+        </p>
+
+        <div class="footer-legal-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <span>·</span>
+            <a href="terms.html">Terms & Conditions</a>
+            <span>·</span>
+            <a href="shipping-policy.html">Shipping Policy</a>
+            <span>·</span>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <span>·</span>
+            <a href="cancellation-policy.html">Cancellation Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

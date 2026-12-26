@@ -1,0 +1,490 @@
+
+/* ==========================================
+   ÉLORA SKIN — CUSTOMER CARE PAGE STYLES
+========================================== */
+
+.policy-page {
+    background: #faf7f2;
+    color: #49392e;
+}
+
+/* HEADER */
+
+.policy-site-header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee7df;
+}
+
+.policy-header-inner {
+    max-width: 1400px;
+    min-height: 82px;
+    margin: 0 auto;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.policy-logo {
+    flex-shrink: 0;
+    color: #38291f;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.policy-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.policy-navigation a {
+    color: #55483e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.policy-navigation a:hover {
+    color: #a17e5e;
+}
+
+.policy-header-inner .shopping-bag-icon {
+    position: relative;
+    flex-shrink: 0;
+    color: #49372a;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+/* PAGE INTRO */
+
+.policy-hero {
+    padding: 75px 20px 55px;
+    background: #eee5da;
+    text-align: center;
+}
+
+.policy-eyebrow {
+    display: block;
+    margin-bottom: 15px;
+    color: #98795d;
+    font-family: "DM Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.policy-hero h1 {
+    margin: 0;
+    color: #342820;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.policy-hero p {
+    max-width: 580px;
+    margin: 17px auto 0;
+    color: #796d62;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* POLICY CONTENT */
+
+.policy-content {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 55px 25px 75px;
+}
+
+.policy-updated {
+    margin-bottom: 35px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e5dbd0;
+    color: #9a897a;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+}
+
+.policy-block {
+    margin-bottom: 32px;
+}
+
+.policy-block h2 {
+    margin: 0 0 12px;
+    color: #49372a;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.policy-block p {
+    margin: 0 0 12px;
+    color: #766b61;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.95;
+}
+
+.policy-block ul {
+    margin: 10px 0 15px;
+    padding-left: 22px;
+    color: #766b61;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.policy-block li {
+    padding-left: 4px;
+    margin-bottom: 5px;
+}
+
+/* CONTACT BOX */
+
+.policy-contact {
+    margin-top: 40px;
+    padding: 25px;
+    border: 1px solid #e4d8ca;
+    background: #f1e9df;
+}
+
+.policy-contact h2 {
+    margin: 0 0 10px;
+    color: #49372a;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.policy-contact p {
+    margin: 0 0 15px;
+    color: #766b61;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.policy-contact a {
+    color: #72553e;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.policy-contact a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 900px) {
+    .policy-header-inner {
+        min-height: 75px;
+        padding: 0 4%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .policy-navigation {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 0 0 13px;
+        gap: 20px;
+    }
+
+    .policy-navigation a {
+        white-space: nowrap;
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .policy-hero {
+        padding: 60px 20px 45px;
+    }
+
+    .policy-hero h1 {
+        font-size: 42px;
+    }
+
+    .policy-hero p {
+        font-size: 12px;
+    }
+
+    .policy-content {
+        padding: 42px 22px 55px;
+    }
+
+    .policy-block {
+        margin-bottom: 27px;
+    }
+
+    .policy-block h2 {
+        font-size: 21px;
+    }
+
+    .policy-block p,
+    .policy-block ul {
+        font-size: 12px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .policy-header-inner {
+        min-height: 65px;
+    }
+
+    .policy-logo {
+        font-size: 20px;
+    }
+
+    .policy-navigation {
+        gap: 17px;
+    }
+
+    .policy-navigation a {
+        font-size: 8px;
+    }
+
+    .policy-hero {
+        padding: 48px 18px 38px;
+    }
+
+    .policy-hero h1 {
+        font-size: 35px;
+    }
+
+    .policy-eyebrow {
+        font-size: 9px;
+    }
+
+    .policy-content {
+        padding: 35px 18px 45px;
+    }
+
+    .policy-block h2 {
+        font-size: 20px;
+    }
+
+    .policy-block p,
+    .policy-block ul {
+        font-size: 11px;
+        line-height: 1.9;
+    }
+
+    .policy-contact {
+        padding: 20px;
+    }
+}
+
+
+/* =================================
+   CUSTOMER CARE PAGES - RESPONSIVE
+================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+    .policy-header-inner {
+        padding: 18px 5%;
+    }
+
+    .policy-navigation {
+        gap: 18px;
+    }
+
+    .policy-navigation a {
+        font-size: 12px;
+    }
+
+    .policy-hero {
+        padding: 65px 5%;
+    }
+
+    .policy-content {
+        width: 90%;
+    }
+
+    .footer-main {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+/* Tablets and large phones */
+@media (max-width: 768px) {
+    .policy-header-inner {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+    }
+
+    .policy-navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .policy-hero {
+        padding: 55px 6%;
+    }
+
+    .policy-hero h1 {
+        font-size: clamp(32px, 7vw, 46px);
+    }
+
+    .policy-content {
+        width: 88%;
+        padding: 35px 0;
+    }
+
+    .policy-content h2 {
+        font-size: 23px;
+    }
+
+    .policy-content p,
+    .policy-content li {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .footer-legal-links {
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    .policy-header-inner {
+        padding: 16px 5%;
+    }
+
+    .policy-logo {
+        font-size: 22px;
+    }
+
+    .policy-navigation {
+        gap: 12px 14px;
+    }
+
+    .policy-navigation a {
+        font-size: 10px;
+    }
+
+    .policy-hero {
+        padding: 45px 6%;
+    }
+
+    .policy-hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .policy-hero p {
+        font-size: 13px;
+    }
+
+    .policy-content {
+        width: 88%;
+        padding: 28px 0;
+    }
+
+    .policy-content h2 {
+        font-size: 20px;
+        margin-top: 28px;
+    }
+
+    .policy-content p,
+    .policy-content li {
+        font-size: 13px;
+    }
+
+    .policy-contact-box {
+        padding: 22px 18px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-column h3,
+    .footer-social-column h3 {
+        font-size: 13px;
+    }
+
+    .footer-column a,
+    .footer-column p {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .policy-navigation {
+        gap: 10px;
+    }
+
+    .policy-navigation a {
+        font-size: 9px;
+    }
+
+    .policy-hero h1 {
+        font-size: 28px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}

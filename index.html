@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLORA SKIN | Skincare & Beauty</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>A LITTLE LUXURY FOR YOUR EVERYDAY SKINCARE ROUTINE <span>✦</span> SHOP YOUR FAVOURITES TODAY</p>
+    </div>
+
+
+<header class="site-header">
+
+    <div class="header-main">
+
+        <!-- Mobile hamburger menu -->
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNavigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Desktop search -->
+        <a href="shop.html#shop-search"
+           class="header-icon desktop-search"
+           aria-label="Search products">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <!-- Brand logo -->
+        <a href="index.html" class="brand-logo">
+            ÉLORA SKIN
+        </a>
+
+        <!-- Header actions -->
+        <div class="header-actions">
+
+            <!-- Mobile search -->
+            <a href="shop.html#shop-search"
+               class="header-icon mobile-search"
+               aria-label="Search products">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <!-- Shopping bag -->
+            <a href="cart.html"
+               class="header-icon shopping-bag-icon"
+               aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-navigation" id="mainNavigation"
+         aria-label="Main navigation">
+
+        <a href="index.html" class="active">HOME</a>
+        <a href="shop.html">SHOP ALL</a>
+        <a href="face-care.html">FACE CARE</a>
+        <a href="body-care.html">BODY CARE</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+
+    <!-- Background video -->
+    <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+    >
+        <source src="assets/elora-hero.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+    </video>
+
+    <!-- Dark overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+
+        <p class="hero-eyebrow">
+            YOUR BEAUTY, YOUR GLOW
+        </p>
+
+        <h1>
+            Your Journey to Healthier-Looking Skin Begins Here.
+        </h1>
+
+        <p class="hero-description">
+            Discover skincare essentials from carefully selected
+            brands to make every routine feel special.
+        </p>
+
+        <a href="shop.html" class="hero-button">
+            SHOP NOW
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#elora-edit" class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+
+</section>
+
+<!-- =================================
+     ELORA BEAUTY EDITORIAL SECTION
+================================= -->
+
+<section class="beauty-edit-section" id="elora-edit">
+
+    <div class="beauty-edit-container">
+
+        <!-- LEFT: EDITORIAL IMAGE -->
+        <div class="beauty-edit-visual reveal-side">
+
+            <img
+                src="assets/elora-edit.jpg"
+                alt="Glowing skin beauty portrait with fresh orange"
+                loading="lazy"
+            >
+
+            <div class="image-caption">
+                <span>THE BEAUTY EDIT</span>
+                <span>01 — ÉLORA SKIN</span>
+            </div>
+
+            <span class="floating-star star-one">✦</span>
+            <span class="floating-star star-two">✧</span>
+
+        </div>
+
+
+        <!-- RIGHT: EDITORIAL CONTENT -->
+        <div class="beauty-edit-content">
+
+            <p class="edit-eyebrow reveal-fall">
+                THE BEAUTY EDIT
+                <span></span>
+                CURATED FOR YOUR GLOW
+            </p>
+
+            <h2 class="edit-heading">
+                <span class="heading-line reveal-fall">
+                    Good skin days
+                </span>
+
+                <span class="heading-line heading-accent reveal-fall">
+                    start with
+                </span>
+
+                <span class="heading-line heading-accent reveal-fall">
+                    better choices.
+                </span>
+            </h2>
+
+            <p class="edit-description reveal-fall">
+                Your skincare journey deserves more than just
+                products. Discover a beautiful selection of face
+                and body care essentials from brands worth knowing,
+                carefully brought together to help you find the
+                perfect additions to your everyday routine.
+            </p>
+
+            <a href="shop.html" class="edit-button reveal-side">
+                <span>FIND YOUR NEW FAVOURITES</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <div class="edit-bottom-note reveal-fall">
+                <span class="note-line"></span>
+                <span>BEAUTY, THOUGHTFULLY SELECTED.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     EXPLORE OUR COLLECTIONS SECTION
+================================= -->
+
+<section class="collections-section" id="shop-categories">
+
+    <div class="collections-container">
+
+        <!-- SECTION INTRODUCTION -->
+        <div class="collections-heading">
+
+            <p class="collections-eyebrow collection-reveal">
+                A ROUTINE FOR EVERY PART OF YOU
+            </p>
+
+            <h2 class="collections-title">
+                <span class="title-line collection-reveal">Explore Our</span>
+                <span class="title-line title-accent collection-reveal">Collections.</span>
+            </h2>
+
+            <p class="collections-description collection-reveal">
+                From everyday face-care essentials to nourishing
+                body-care favourites, discover products that make
+                caring for your skin feel special.
+            </p>
+
+        </div>
+
+
+        <!-- COLLECTION CARDS -->
+        <div class="collections-grid">
+
+            <!-- BODY CARE — LEFT -->
+            <a href="body-care.html"
+               class="collection-card body-care-card"
+               aria-label="Shop Body Care">
+
+                <div class="collection-image-wrap">
+
+                    <img
+                        src="assets/elora-body-care.jpg"
+                        alt="Body care essentials including body lotion, body butter, scrub and body oil"
+                        class="collection-image"
+                        loading="lazy"
+                    >
+
+                    <div class="collection-image-overlay"></div>
+
+                </div>
+
+                <div class="collection-card-content">
+
+                    <p class="collection-card-eyebrow">
+                        NOURISH FROM HEAD TO TOE
+                    </p>
+
+                    <h3>Body Care</h3>
+
+                    <p class="collection-card-description">
+                        Give your skin the care, softness and nourishment
+                        it deserves.
+                    </p>
+
+                    <span class="collection-link">
+                        SHOP BODY CARE
+                        <span class="collection-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- FACE CARE — RIGHT -->
+            <a href="face-care.html"
+               class="collection-card face-care-card"
+               aria-label="Shop Face Care">
+
+                <div class="collection-image-wrap">
+
+                    <img
+                        src="assets/elora-face-care.jpg"
+                        alt="Woman applying face cream alongside facial skincare essentials"
+                        class="collection-image"
+                        loading="lazy"
+                    >
+
+                    <div class="collection-image-overlay"></div>
+
+                </div>
+
+                <div class="collection-card-content">
+
+                    <p class="collection-card-eyebrow">
+                        YOUR GLOW STARTS HERE
+                    </p>
+
+                    <h3>Face Care</h3>
+
+                    <p class="collection-card-description">
+                        Find everyday essentials to support your
+                        skin's unique needs.
+                    </p>
+
+                    <span class="collection-link">
+                        SHOP FACE CARE
+                        <span class="collection-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </span>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="collections-bottom-note collection-reveal">
+            <span class="collections-note-line"></span>
+            <span>YOUR SKINCARE. YOUR BEAUTY.</span>
+            <span class="collections-note-line"></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     FEATURED PRODUCTS SECTION
+================================= -->
+
+<section class="featured-section" id="featured-products">
+
+    <div class="featured-container">
+
+        <div class="featured-heading">
+            <div class="featured-heading-copy">
+                <p class="featured-eyebrow">A LITTLE SOMETHING FOR YOUR SKIN</p>
+                <h2>Meet Your New <span>Beauty Store.</span></h2>
+                <p class="featured-intro">
+                    Face-care and body-care essentials curated
+                    from brands worth knowing.
+                </p>
+            </div>
+
+            <a href="shop.html" class="featured-view-all">
+                EXPLORE SHOP ALL
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <!-- Product filters -->
+        <div class="featured-toolbar">
+            <div class="featured-filters" aria-label="Filter featured products">
+                <button class="product-filter is-active"
+                        type="button" data-filter="all">ALL PRODUCTS</button>
+                <button class="product-filter"
+                        type="button" data-filter="face">FACE CARE</button>
+                <button class="product-filter"
+                        type="button" data-filter="body">BODY CARE</button>
+            </div>
+
+            <p class="featured-count">
+                <span id="featuredCount"></span>
+            </p>
+        </div>
+
+        <!-- JavaScript renders the 20 product cards here -->
+        <div class="featured-products-grid" id="featuredProductsGrid"></div>
+
+        <div class="featured-bottom">
+            <p>GOOD SKINCARE. GREAT FINDS. ALL IN ONE PLACE.</p>
+            <a href="shop.html">
+                SHOP ALL PRODUCTS
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     ÉLORA SKIN EXPERIENCE
+========================================== -->
+
+<section class="experience-section" id="elora-experience">
+
+    <div class="experience-container">
+
+        <!-- LEFT: BRAND CONTENT -->
+
+        <div class="experience-copy">
+
+            <div class="experience-eyebrow">
+                <span class="experience-eyebrow-line"></span>
+                <span>THE ÉLORA EXPERIENCE</span>
+            </div>
+
+            <h2 class="experience-heading">
+                <span class="heading-line">A Little More</span>
+                <span class="heading-line heading-accent">Love for Your</span>
+                <span class="heading-line heading-accent">Skin.</span>
+            </h2>
+
+            <p class="experience-description">
+                At ÉLORA SKIN, we believe finding the right skincare
+                should feel simple and enjoyable. Discover a
+                thoughtfully curated collection of face and body
+                care essentials from brands we love, bringing you
+                more ways to care for your skin and feel good in
+                your everyday routine.
+            </p>
+
+            <a href="shop.html" class="experience-button">
+                <span>EXPLORE THE COLLECTION</span>
+
+                <span class="experience-button-icon">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+
+            <div class="experience-note">
+                <span class="experience-note-line"></span>
+                <span>BEAUTY, THOUGHTFULLY SELECTED.</span>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT: LIFESTYLE IMAGE -->
+
+        <div class="experience-visual">
+
+            <div class="experience-image-frame">
+
+                <img
+                    src="assets/elora-experience.jpg"
+                    alt="Woman enjoying a relaxing skincare routine"
+                    class="experience-image"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="experience-image-caption">
+                <span>THE ÉLORA EDIT</span>
+                <span>EVERYDAY BEAUTY</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- CUSTOMER TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+
+    <div class="testimonials-container">
+
+        <div class="testimonials-intro">
+            <span class="testimonials-eyebrow">
+                <span class="testimonials-eyebrow-line"></span>
+                THE ÉLORA EXPERIENCE
+            </span>
+
+            <h2>
+                Beautiful Experiences,<span>From Our Customers</span>
+            </h2>
+
+            <p>
+                A little love, a little self-care, and a whole lot of
+                confidence. Explore these sample stories from the
+                ÉLORA community.
+            </p>
+        </div>
+
+        <div class="testimonials-display">
+
+            <div class="testimonial-stack" id="testimonialStack"
+                 aria-live="polite">
+                <!-- Testimonial cards are added with JavaScript -->
+            </div>
+
+            <div class="testimonial-controls">
+                <span class="testimonial-counter" id="testimonialCounter">
+                    01 / 10
+                </span>
+
+                <button class="testimonial-next" id="testimonialNext"
+                        type="button" aria-label="Show next testimonial">
+                    <span>NEXT STORY</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- NEWSLETTER SECTION -->
+<section class="newsletter-section" id="newsletter">
+
+    <div class="newsletter-orbit">
+
+        <div class="newsletter-circle"></div>
+
+        <div class="newsletter-content">
+
+            <span class="newsletter-eyebrow">
+                A NOTE FROM ÉLORA
+            </span>
+
+            <h2>
+                Stay in the<br>
+                <span>Glow.</span>
+            </h2>
+
+            <p class="newsletter-description">
+                Get skincare inspiration, new arrivals and
+                special little updates delivered straight
+                to your inbox.
+            </p>
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Your email address"
+                    aria-label="Your email address"
+                    required
+                >
+
+                <button type="submit">
+                    SUBSCRIBE
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <p class="newsletter-message"
+               id="newsletterMessage"
+               role="status"
+               aria-live="polite"></p>
+
+            <span class="newsletter-small-text">
+                A little beauty inspiration. No unnecessary noise.
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     ÉLORA SKIN FOOTER
+===================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">ÉLORA SKIN</a>
+
+            <p>
+                Thoughtfully curated skincare and beauty essentials
+                to make every day feel a little more beautiful.
+            </p>
+
+            <a
+                href="https://wa.me/2347025472886"
+                class="footer-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                Chat with us
+            </a>
+        </div>
+
+        <!-- EXPLORE -->
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop All</a>
+            <a href="face-care.html">Face Care</a>
+            <a href="body-care.html">Body Care</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- CUSTOMER CARE -->
+        <div class="footer-column">
+            <h3>CUSTOMER CARE</h3>
+
+            <a href="shipping-policy.html">Shipping & Delivery</a>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <a href="cancellation-policy.html">Order Cancellation</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="footer-column footer-social-column">
+            <h3>FOLLOW ÉLORA</h3>
+
+            <p>
+                A little beauty inspiration, wherever you are.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="index.html" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="index.html" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="index.html" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a href="index.html" aria-label="Pinterest">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+
+        <p class="footer-copyright">
+            © 2026 ÉLORA SKIN. All rights reserved.
+        </p>
+
+        <div class="footer-legal-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <span>·</span>
+            <a href="terms.html">Terms & Conditions</a>
+            <span>·</span>
+            <a href="shipping-policy.html">Shipping Policy</a>
+            <span>·</span>
+            <a href="returns-refunds.html">Returns & Refunds</a>
+            <span>·</span>
+            <a href="cancellation-policy.html">Cancellation Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

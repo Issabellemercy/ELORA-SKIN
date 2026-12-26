@@ -1,0 +1,258 @@
+
+/* ==========================================
+   CART RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1050px) {
+
+    .cart-content {
+        grid-template-columns: minmax(0, 1fr) 330px;
+        gap: 30px;
+    }
+
+    .cart-summary {
+        padding: 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1.3fr 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 768px) {
+
+    .cart-page {
+        padding: 60px 5% 75px;
+    }
+
+    .cart-heading {
+        margin-bottom: 45px;
+    }
+
+    .cart-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .cart-summary {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .cart-item {
+        grid-template-columns: 100px minmax(0, 1fr) auto;
+        gap: 17px;
+    }
+
+    .cart-item-image {
+        width: 100px;
+        height: 115px;
+    }
+
+    .cart-item-name {
+        font-size: 17px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 30px;
+    }
+
+    .footer-contact {
+        grid-column: auto;
+    }
+
+    .site-footer {
+        padding: 55px 5% 0;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 520px) {
+
+    .cart-page {
+        padding: 45px 5% 60px;
+    }
+
+    .cart-heading {
+        margin-bottom: 35px;
+    }
+
+    .cart-heading h1 {
+        font-size: 38px;
+    }
+
+    .cart-heading-description {
+        max-width: 300px;
+        margin: 12px auto 0;
+        font-size: 11px;
+    }
+
+    .cart-items-heading h2 {
+        font-size: 24px;
+    }
+
+    .cart-item {
+        grid-template-columns: 85px minmax(0, 1fr);
+        gap: 14px;
+        position: relative;
+        padding: 20px 0 24px;
+    }
+
+    .cart-item-image {
+        width: 85px;
+        height: 105px;
+    }
+
+    .cart-item-details {
+        padding-right: 0;
+    }
+
+    .cart-item-name {
+        font-size: 16px;
+    }
+
+    .cart-item-brand {
+        font-size: 9px;
+    }
+
+    .cart-item-unit-price {
+        margin-top: 8px;
+        font-size: 12px;
+    }
+
+    .cart-item-actions {
+        gap: 12px;
+        margin-top: 11px;
+    }
+
+    .quantity-control {
+        height: 31px;
+    }
+
+    .quantity-control button {
+        width: 28px;
+        height: 29px;
+    }
+
+    .quantity-control span {
+        min-width: 23px;
+    }
+
+    .cart-item-total {
+        position: absolute;
+        right: 0;
+        bottom: 25px;
+        font-size: 12px;
+    }
+
+    .remove-item {
+        font-size: 9px;
+    }
+
+    .cart-summary {
+        padding: 23px 19px;
+    }
+
+    .summary-heading h2 {
+        font-size: 24px;
+    }
+
+    .summary-total strong {
+        font-size: 21px;
+    }
+
+    .empty-cart {
+        padding: 55px 15px;
+    }
+
+    .empty-cart h2 {
+        font-size: 24px;
+    }
+
+    .site-footer {
+        padding: 45px 6% 0;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+        padding-bottom: 40px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand > p {
+        max-width: 320px;
+    }
+
+    .footer-contact {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 350px) {
+
+    .cart-heading h1 {
+        font-size: 33px;
+    }
+
+    .cart-item {
+        grid-template-columns: 72px minmax(0, 1fr);
+        gap: 11px;
+    }
+
+    .cart-item-image {
+        width: 72px;
+        height: 95px;
+    }
+
+    .cart-item-name {
+        font-size: 14px;
+    }
+
+    .cart-item-actions {
+        flex-wrap: wrap;
+    }
+
+    .cart-item-total {
+        font-size: 11px;
+    }
+
+    .checkout-button {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+}
