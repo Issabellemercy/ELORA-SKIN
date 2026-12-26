@@ -9,6 +9,7 @@
     min-height: 600px;
     padding: 75px 6% 100px;
     background: var(--color-background);
+    position: sticky;
 }
 
 
